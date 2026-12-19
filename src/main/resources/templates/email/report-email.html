@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body style="font-family:Arial,sans-serif;color:#222">
+  <h2>Transaction report</h2>
+  <p>Period: <b th:text="${from}">from</b> to <b th:text="${to}">to</b></p>
+  <table cellpadding="6" style="border-collapse:collapse;border:1px solid #ccc">
+    <tr><td>Total transactions</td><td th:text="${count}">0</td></tr>
+    <tr><td>Total amount</td><td th:text="${total}">0</td></tr>
+  </table>
+  <p>The detailed CSV and summary files are attached.</p>
+  <p style="color:#777">This is an automated message.</p>
+</body>
+</html>
